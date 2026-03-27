@@ -1,0 +1,36 @@
+.simple-page-card {
+  border-radius: 26px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 18px 40px rgba(87, 77, 157, 0.08);
+}
+
+.simple-page-badge {
+  display: inline-flex;
+  padding: 8px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #574d9d;
+  background: rgba(255, 255, 255, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.simple-page-title {
+  margin: 0;
+  font-size: 2rem;
+  color: #2b2142;
+  font-weight: 800;
+}
+
+.simple-page-text {
+  margin-top: 14px;
+  max-width: 760px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #5f5b7a;
+}
